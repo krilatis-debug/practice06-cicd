@@ -22,7 +22,7 @@ jobs:
         node: [20, 22]
     steps:
       - name: Отримати код
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Налаштувати Node.js
         uses: actions/setup-node@v4
